@@ -1,0 +1,5 @@
+import type { Experience } from '@/types';
+export const experience: Experience[] = [
+ {company:'Bdjobs.com', role:'Mobile Application Developer', period:'October 2026 – Present', mode:'On-site', technologies:['Kotlin','Kotlin Multiplatform','Android','iOS','REST APIs'], contributions:['Migrated the existing Sales Dashboard application from native Kotlin to Kotlin Multiplatform, enabling Android and iOS support.','Fixed bugs and UI layout issues across the main Bdjobs mobile application to improve stability, usability and visual consistency.']},
+ {company:'NNSEL',role:'Mobile Apps Developer Intern',period:'July 2026 – September 2026',mode:'Hybrid',technologies:['Flutter','Dart','Riverpod','Dio','OpenStreetMap'],contributions:['Developed a subscription-based mobile and web HRM application with 15+ modules, including payroll, attendance and leave.','Integrated 200+ REST API endpoints using Dio and Riverpod.','Implemented role-based access, secure authentication and location-based attendance using OpenStreetMap.']}
+];

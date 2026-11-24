@@ -1,0 +1,5 @@
+import { skills } from '@/data/skills';
+import { Breadcrumb, PageIntro, ContactCTA } from '@/components/shared';
+import { metadata as meta } from '@/lib/site';
+export const metadata=meta('Skills','Mobile engineering skills spanning Kotlin, Flutter, REST APIs, application architecture, persistence and development tools.','/skills/');
+export default function Skills(){return <><div className="page-shell"><Breadcrumb name="Skills" path="/skills/"/><PageIntro label="TECHNICAL TOOLKIT" title="A practical stack for dependable software." description="Mobile engineering at the core, supported by application architecture, API integration and the tools needed to ship maintainable products."/><div className="skills-grid">{skills.map(s=><section key={s.name}><h2>{s.name}</h2><div className="tags">{s.items.map(i=><span key={i}>{i}</span>)}</div></section>)}</div><div className="principle-note"><h2>Tools serve the problem.</h2><p>I choose technologies around the needs of the product: platform behavior, maintainability, data flow and the experience of the people using it.</p></div></div><ContactCTA/></>}
