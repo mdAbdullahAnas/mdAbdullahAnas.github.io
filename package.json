@@ -5,7 +5,7 @@
   "packageManager": "pnpm@11.25.0",
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "next build && node scripts/fix-segment-paths.mjs",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "verify": "node scripts/verify-export.mjs"

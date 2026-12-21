@@ -2,7 +2,7 @@ import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import assert from 'node:assert/strict';
 const root=join(process.cwd(),'out');
-const base=(process.env.NEXT_PUBLIC_BASE_PATH??'/Website').replace(/\/$/,'');
+const base=(process.env.NEXT_PUBLIC_BASE_PATH??'/').replace(/\/$/,'');
 const routes=['','about','experience','projects','skills','education','research','contact',...['split-mate','kiddo','sales-dashboard','matching','hrm-application','school-management-system','alisd-net','arduino-radar'].map(p=>`projects/${p}`)];
 for(const route of routes){const file=join(root,route,'index.html');assert(existsSync(file),`Missing route ${route}`);const html=readFileSync(file,'utf8');assert(/<h1[ >]/.test(html),`No h1: ${route}`);assert(html.includes('rel="canonical"'),`No canonical: ${route}`);assert(!html.includes('localhost'),`Localhost metadata: ${route}`);assert(!html.includes('href="#"'),`Placeholder link: ${route}`)}
 let checked=0;const errors=[];

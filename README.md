@@ -12,7 +12,7 @@ pnpm install
 pnpm dev
 ```
 
-Open `http://localhost:3000/Website/`. npm also supports the scripts (`npm install`, `npm run dev`, `npm run lint`, `npx tsc --noEmit`, `npm run build`). Do not commit a second lockfile when using npm locally; CI installs from `pnpm-lock.yaml`.
+Open `http://localhost:3000/`. npm also supports the scripts (`npm install`, `npm run dev`, `npm run lint`, `npx tsc --noEmit`, `npm run build`). Do not commit a second lockfile when using npm locally; CI installs from `pnpm-lock.yaml`.
 
 ```sh
 pnpm lint
@@ -21,7 +21,7 @@ pnpm build
 pnpm verify
 ```
 
-`verify` checks every expected page and local link/asset in the exported HTML, including the repository prefix. Serve `out/` using a static server mounted at `/Website/` to inspect the production build.
+`verify` checks every expected page and local link/asset in the exported HTML, including the repository prefix. Serve `out/` using a static server mounted at `/` to inspect the production build.
 
 ## Architecture
 
@@ -38,18 +38,18 @@ Server Components are the default. Client JavaScript is limited to navigation/th
 
 ## GitHub Pages
 
-Push this folder as the root of the `Website` repository on `main`. In repository Settings → Pages, choose **GitHub Actions** as the deployment source. The included workflow installs dependencies, runs lint/types, exports the site, checks local references, uploads `out/` and deploys it. This workspace preparation does not itself create a remote repository or publish the site.
+Push this folder as the root of the `mdAbdullahAnas.github.io` repository on `main`. In repository Settings → Pages, choose **GitHub Actions** as the deployment source. The included workflow installs dependencies, runs lint/types, exports the site, checks local references, uploads `out/` and deploys it. This workspace preparation does not itself create a remote repository or publish the site.
 
-The configured target is `https://mdabdullahanas.github.io/Website/`.
+The configured target is `https://mdabdullahanas.github.io/`.
 
 Optional build variables:
 
 | Variable | Default | Meaning |
 | --- | --- | --- |
 | `NEXT_PUBLIC_SITE_URL` | `https://mdabdullahanas.github.io` | Origin only; no repository subpath |
-| `NEXT_PUBLIC_BASE_PATH` | `/Website` | Repository prefix, or empty for a root/custom-domain site |
+| `NEXT_PUBLIC_BASE_PATH` | `/` | Root site; use a repository prefix (for example `/Website`) for a project site |
 
-Set repository Actions variable `SITE_URL` to change the origin and `BASE_PATH` to change the prefix. To deploy at the root, set `BASE_PATH` to `/` (normalized to an empty string). For a custom domain, configure it in GitHub Pages and add `public/CNAME` with the real domain, then set `SITE_URL` to its HTTPS origin and `BASE_PATH` to `/`. Rebuild whenever these change. No production metadata uses localhost.
+Set repository Actions variable `SITE_URL` to change the origin and `BASE_PATH` to change the prefix. For a project repository, set `BASE_PATH` to its repository prefix; for this root site, leave it unset or use `/` (normalized to an empty string). For a custom domain, configure it in GitHub Pages and add `public/CNAME` with the real domain, then set `SITE_URL` to its HTTPS origin and `BASE_PATH` to `/`. Rebuild whenever these change. No production metadata uses localhost.
 
 ## Updating content
 

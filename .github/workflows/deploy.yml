@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       NEXT_PUBLIC_SITE_URL: ${{ vars.SITE_URL || 'https://mdabdullahanas.github.io' }}
-      NEXT_PUBLIC_BASE_PATH: ${{ vars.BASE_PATH || '/Website' }}
+      NEXT_PUBLIC_BASE_PATH: ${{ vars.BASE_PATH || '/' }}
     steps:
       - uses: actions/checkout@v4
       - uses: pnpm/action-setup@v4
