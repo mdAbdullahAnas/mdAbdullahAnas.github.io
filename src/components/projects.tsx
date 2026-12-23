@@ -1,6 +1,8 @@
+import { ProjectPreview, getProjectShots } from '@/components/project-media';
 import Link from 'next/link';
 import type { Project } from '@/types';
 export function ProjectVisual({project}:{project:Project}) {
+  if (getProjectShots(project.slug).length) return <ProjectPreview slug={project.slug} title={project.title} />;
  return <div className={`project-visual ${project.visual}`} role="img" aria-label={`${project.title} illustrative preview, not an application screenshot`}>
  {project.visual==='split'?<><div className="visual-label">SPLIT MATE / ANDROID</div><div className="phone"><div className="phone-speaker"/><span className="phone-time">9:41</span><div className="phone-content"><small>Good times, shared fairly.</small><h3>Weekend trip</h3><div className="balance"><span>Group balance</span><strong>৳ 4,800</strong><small>Everything in one place</small></div><div className="transaction"><i>↔</i><span>Dinner with friends<small>Shared expense</small></span><b>৳ 1,200</b></div><div className="transaction"><i>≋</i><span>Getting there<small>Transport</small></span><b>৳ 600</b></div><div className="phone-button">Add an expense</div></div></div><span className="visual-caption">Less math. More memories.</span></>
  :project.visual==='kiddo'?<><div className="visual-label">KIDDO / FLUTTER</div><div className="learning-card"><span className="learning-star">✦</span><h3>Big ideas.<br/>Little explorers.</h3><div className="learning-shapes"><i>A</i><i>2</i><i>★</i></div><span>Play. Discover. Grow.</span></div></>

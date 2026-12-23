@@ -1,3 +1,5 @@
+import Image from 'next/image';
+import { asset } from '@/lib/site';
 import Link from 'next/link';
 import { personal } from '@/data/personal';
 import { projects } from '@/data/projects';
@@ -8,7 +10,7 @@ import { Timeline, ResearchList, ContactCTA, ResumeLink } from '@/components/sha
 export default function Home() {
   return <>
     <section className="hero studio-hero" aria-label="Introduction">
-      <div className="hero-copy"><div className="studio-avatar" aria-hidden="true">AA</div><div className="eyebrow">SOFTWARE ENGINEER · DHAKA, BANGLADESH</div>
+      <div className="hero-copy"><div className="studio-avatar"><Image src={asset('/images/portfolio/profile.jpg')} alt="Portrait of Abdullah Anas" width={400} height={400} priority /></div><div className="eyebrow">SOFTWARE ENGINEER · DHAKA, BANGLADESH</div>
         <h1 className="studio-name">Abdullah<br/>Anas<span>.</span></h1><p className="studio-tagline">Building reliable mobile experiences through engineering</p>
         <p className="hero-description">{personal.intro}</p><div className="hero-buttons"><Link className="button primary" href="/contact/">Get in Touch</Link><Link className="button secondary" href="/projects/">View Projects</Link><ResumeLink/></div>
         <div className="socials"><a href={personal.github} target="_blank" rel="noopener noreferrer">GitHub</a><a href={personal.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a><a href={`mailto:${personal.email}`}>Email</a></div>
