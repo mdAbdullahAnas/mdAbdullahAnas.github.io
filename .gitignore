@@ -5,3 +5,5 @@ out/
 .env*.local
 .sites-runtime/
 tmp/
+
+/portfolio-originals/

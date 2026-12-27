@@ -1,5 +1,31 @@
 import { ProjectGallery } from '@/components/project-media';
-import { Breadcrumb, PageIntro, Timeline, ContactCTA } from '@/components/shared';
+import { ProjectCard } from '@/components/projects';
+import { Breadcrumb, PageIntro, Role, ContactCTA } from '@/components/shared';
+import { experience } from '@/data/experience';
+import { projects } from '@/data/projects';
 import { metadata as meta } from '@/lib/site';
-export const metadata=meta('Experience','Mobile application development at Bdjobs.com and NNSEL: Kotlin Multiplatform migration, Flutter, and API integration.','/experience/');
-export default function Experience(){return <><div className="page-shell"><Breadcrumb name="Experience" path="/experience/"/><PageIntro label="PROFESSIONAL JOURNEY" title="Engineering through real-world delivery." description="From connected HR workflows to cross-platform business applications, my experience is grounded in building and improving useful software."/><Timeline/><ProjectGallery slug="experience-photos" title="Experience" heading="At Bdjobs.com and NNSEL" /><ProjectGallery slug="bdjobs-ai" title="Bdjobs AI matching" heading="Bdjobs AI matching" /><section className="section prose"><h2>A consistent engineering focus.</h2><p>Across roles, my work connects interface development, application logic and REST APIs. I focus on predictable behavior, clear application structure and resolving the issues that affect everyday use.</p></section></div><ContactCTA/></>}
+
+export const metadata = meta('Experience', 'Mobile development at Bdjobs.com and NNSEL, including the Bdjobs Main App, Sales Dashboard and HRM Application.', '/experience/');
+
+export default function Experience() {
+  return <>
+    <div className="page-shell">
+      <Breadcrumb name="Experience" path="/experience/" />
+      <PageIntro label="PROFESSIONAL JOURNEY" title="Work experience" description="Mobile applications I worked on at Bdjobs.com and NNSEL." />
+      {experience.map((role, index) => (
+        <section key={role.company} className="section" aria-label={role.company}>
+          <div className="timeline"><Role e={role} i={index} /></div>
+          <div className="project-grid">
+            {role.projectSlugs.map(slug => {
+              const project = projects.find(item => item.slug === slug);
+              if (!project) throw new Error(`Unknown project: ${slug}`);
+              return <ProjectCard key={slug} project={project} />;
+            })}
+          </div>
+          <ProjectGallery slug={role.office} title={role.company} heading={`At ${role.company}`} />
+        </section>
+      ))}
+    </div>
+    <ContactCTA />
+  </>;
+}

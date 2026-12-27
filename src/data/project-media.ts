@@ -1,0 +1,73 @@
+type Shot = { file: string; caption: string; width: number; height: number };
+
+export const shots: Record<string, Shot[]> = {
+  'kiddo': [
+    { file: 'Projet/App/Kiddo/1 Home App.jpg', caption: 'App launcher', width: 1080, height: 2400 },
+    { file: 'Projet/App/Kiddo/2 App home page.jpg', caption: 'Game menu', width: 1080, height: 2400 },
+    { file: 'Projet/App/Kiddo/3 Math game.jpg', caption: 'Math game', width: 1080, height: 2400 },
+    { file: 'Projet/App/Kiddo/4 Geometry Game.jpg', caption: 'Geometry game', width: 1080, height: 2400 },
+    { file: 'Projet/App/Kiddo/5 Sequence Game.jpg', caption: 'Sequence game', width: 1080, height: 2400 },
+    { file: 'Projet/App/Kiddo/6 Puzzle Game.jpg', caption: 'Puzzle game', width: 1080, height: 2400 },
+    { file: 'Projet/App/Kiddo/7 Game Complete .jpg', caption: 'Level complete', width: 1080, height: 2400 },
+    { file: 'Projet/App/Kiddo/8 Pair match.jpg', caption: 'Pair matching', width: 1080, height: 2400 },
+    { file: 'Projet/App/Kiddo/9 Guessing Game Flag.jpg', caption: 'Flag quiz', width: 1080, height: 2400 },
+    { file: 'Projet/App/Kiddo/10 Game level.jpg', caption: 'Game levels', width: 1080, height: 2400 },
+  ],
+  'matching': [
+    { file: 'Projet/App/Matching/0 Play Store.jpg', caption: 'Google Play listing', width: 1080, height: 796 },
+    { file: 'Projet/App/Matching/1 Home App.jpg', caption: 'App launcher', width: 1080, height: 2400 },
+    { file: 'Projet/App/Matching/2 App Front page.jpg', caption: 'Level selection', width: 1080, height: 2400 },
+    { file: 'Projet/App/Matching/3 Level 5 playing.jpg', caption: 'Level 5 gameplay', width: 1080, height: 2400 },
+    { file: 'Projet/App/Matching/4 Level 5 complete.jpg', caption: 'Level 5 complete', width: 1080, height: 2400 },
+    { file: 'Projet/App/Matching/5 Level 18.jpg', caption: 'Level 18', width: 1080, height: 2400 },
+  ],
+  'split-mate': [
+    { file: 'Projet/App/Split Mate/0 Play Store .jpg', caption: 'Google Play listing', width: 1076, height: 840 },
+    { file: 'Projet/App/Split Mate/1 Home App.jpg', caption: 'App launcher', width: 1080, height: 2400 },
+    { file: 'Projet/App/Split Mate/2 App Font page.jpg', caption: 'Trip overview', width: 1080, height: 2400 },
+    { file: 'Projet/App/Split Mate/3 Item Home .jpg', caption: 'Group expenses', width: 1080, height: 2400 },
+    { file: 'Projet/App/Split Mate/4 Item Home details.jpg', caption: 'Expense details', width: 1080, height: 2400 },
+    { file: 'Projet/App/Split Mate/5 Add Expense.jpg', caption: 'Add an expense', width: 1080, height: 2400 },
+    { file: 'Projet/App/Split Mate/6 Add Expense Multiple.jpg', caption: 'Split an expense', width: 1080, height: 2400 },
+    { file: 'Projet/App/Split Mate/7 Group Wallet.jpg', caption: 'Group wallet', width: 1080, height: 2400 },
+    { file: 'Projet/App/Split Mate/8 Summary.jpg', caption: 'Summary', width: 1080, height: 2400 },
+    { file: 'Projet/App/Split Mate/9 Indivisual balance.jpg', caption: 'Individual balances', width: 1080, height: 2400 },
+    { file: 'Projet/App/Split Mate/10 Pdf indivisual Screenshort.jpg', caption: 'Individual PDF report', width: 1080, height: 2400 },
+  ],
+  'bdjobs-office': [
+    { file: 'Projet/Experience/BD Jobs/Picture/1 Office Day Bdjobs.jpg', caption: 'Bdjobs team', width: 1276, height: 956 },
+  ],
+  'nnsel-office': [
+    { file: 'Projet/Experience/NNSEL/Picture/1 Office days.jpg', caption: 'NNSEL workspace', width: 1080, height: 810 },
+    { file: 'Projet/Experience/NNSEL/Picture/2 Office days2.jpg', caption: 'NNSEL office', width: 1076, height: 1400 },
+  ],
+  'bdjobs-main-app': [
+    { file: 'Projet/Experience/BD Jobs/Project/BD jobs Main App/AI matching feature/1 Ai Matching in  Applied Job.jpg', caption: 'Applied jobs', width: 1080, height: 1904 },
+    { file: 'Projet/Experience/BD Jobs/Project/BD jobs Main App/AI matching feature/2 Ai Matching In job details Animation .jpg', caption: 'Job matching animation', width: 1080, height: 2400 },
+    { file: 'Projet/Experience/BD Jobs/Project/BD jobs Main App/AI matching feature/3 Ai Matching In job details Matching Details.jpg', caption: 'Matching details', width: 1080, height: 2400 },
+    { file: 'Projet/Experience/BD Jobs/Project/BD jobs Main App/AI matching feature/4 Ai Matching In job details Matching Details2.jpg', caption: 'Skills match', width: 1080, height: 2400 },
+  ],
+  'sales-dashboard': [
+    { file: 'Projet/Experience/BD Jobs/Project/Sales Dashboard/1 Home App .jpg', caption: 'App launcher — dashboard interface not shown', width: 1080, height: 2400 },
+  ],
+  'hrm-application': [
+    { file: 'Projet/Experience/NNSEL/Project/HRM/1 Home App.jpg', caption: 'App launcher', width: 1080, height: 2400 },
+    { file: 'Projet/Experience/NNSEL/Project/HRM/2 App Log in page.jpg', caption: 'Sign in', width: 1080, height: 2400 },
+    { file: 'Projet/Experience/NNSEL/Project/HRM/3 Admin Dashboard.jpg', caption: 'Admin dashboard', width: 932, height: 2084 },
+    { file: 'Projet/Experience/NNSEL/Project/HRM/4 Admin Navigartion .jpg', caption: 'Admin navigation', width: 816, height: 1776 },
+    { file: 'Projet/Experience/NNSEL/Project/HRM/5 Admin Atendance Table.jpg', caption: 'Attendance table', width: 732, height: 1592 },
+    { file: 'Projet/Experience/NNSEL/Project/HRM/6 Admin View All Emp.jpg', caption: 'Employee directory', width: 832, height: 1800 },
+    { file: 'Projet/Experience/NNSEL/Project/HRM/7 Admin Designation.jpg', caption: 'Job designations', width: 820, height: 1800 },
+    { file: 'Projet/Experience/NNSEL/Project/HRM/8 Manager dashboard.jpg', caption: 'Manager dashboard', width: 952, height: 2080 },
+    { file: 'Projet/Experience/NNSEL/Project/HRM/9 Emp Profile.jpg', caption: 'Employee profile', width: 836, height: 1804 },
+    { file: 'Projet/Experience/NNSEL/Project/HRM/10 Emp Dashboard.jpg', caption: 'Employee dashboard', width: 960, height: 2084 },
+    { file: 'Projet/Experience/NNSEL/Project/HRM/11 Emp navigation.jpg', caption: 'Employee navigation', width: 800, height: 1764 },
+    { file: 'Projet/Experience/NNSEL/Project/HRM/12 Emp Give Attendance.jpg', caption: 'Record attendance', width: 920, height: 2036 },
+    { file: 'Projet/Experience/NNSEL/Project/HRM/13 Emp tendance Module.jpg', caption: 'Attendance module', width: 748, height: 1656 },
+    { file: 'Projet/Experience/NNSEL/Project/HRM/14 Emp Attendance Details.jpg', caption: 'Attendance details', width: 888, height: 1980 },
+  ],
+  'arduino-radar': [
+    { file: 'Projet/Paper/Arduno based Rader system/1 Paper in book.jpg', caption: 'Radar research poster', width: 960, height: 1280 },
+    { file: 'Projet/Paper/Arduno based Rader system/2 Research Partner.jpg', caption: 'Research team', width: 960, height: 1280 },
+  ],
+};

@@ -32,3 +32,10 @@
 .media-preview { position: relative; } .media-preview-caption { position: absolute; left: 12px; right: 12px; bottom: 8px; padding: 5px 8px; border-radius: 6px; background: rgba(8,20,22,.9); color: #e5efec; text-align: center; font-size: .72rem; line-height: 1.3; }
 
 .media-hint { color: var(--muted); font-size: .875rem; margin: 0 0 18px; } .media-frame:focus-visible { outline: 2px solid #46d8a2; outline-offset: 3px; }
+
+.about-portrait { width: 100%; max-width: 440px; margin: 0 auto; }
+.about-portrait img { display: block; width: 100%; height: auto; border-radius: 18px; }
+.about-portrait figcaption { margin-top: 12px; color: var(--muted); font-size: .9rem; }
+#education { scroll-margin-top: 96px; }
+#education .degree-card { margin: 32px 0 24px; }
+#education h3 { font-size: clamp(1.15rem, 2vw, 1.6rem); line-height: 1.35; }

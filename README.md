@@ -66,3 +66,7 @@ The reference `https://raajupahlowan.github.io/#projects` was reviewed for its h
 ## Contact behavior
 
 The form validates required fields and email format, then opens a properly encoded `mailto:` draft in the visitor's email application. The visitor must send the draft. The website never reports a successful submission and does not collect or store form data. Direct email remains available if no mail handler is configured.
+
+## Portfolio images
+
+Preserve the JPG names and folders under `public/images/portfolio/Projet/`. Keep documents outside public. List each gallery in `src/data/project-media.ts` in numeric order with captions and pixel dimensions. The first image (0 when available, otherwise 1) is the clickable project cover. Run `pnpm build` and `pnpm verify` before publishing.
